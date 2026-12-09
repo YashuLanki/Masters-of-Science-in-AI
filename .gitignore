@@ -8,6 +8,7 @@ __pycache__/
 *.pyc
 *Assignment*.docx
 script.md
+script_shots/
 CLAUDE.md
 *.zip
 *.mp4
