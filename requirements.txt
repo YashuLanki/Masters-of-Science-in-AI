@@ -80,14 +80,19 @@ notebook==7.6.4
 notebook_shim==0.2.4
 numba==0.68.0
 numpy==2.5.4
+numpy-typing-compat==20260602.2.5
 openpyxl==3.1.5
+optype==0.19.0
 packaging==26.3
 pandas==3.1.0
+pandas-flavor==0.8.1
+pandas-stubs==3.1.0.261029
 pandocfilters==1.5.1
 parso==0.8.7
 patsy==1.0.3
 pexpect==4.9.0
 pillow==13.0.0
+pingouin==0.7.0
 platformdirs==4.14.3
 prometheus_client==0.26.0
 prompt_toolkit==3.0.53
@@ -112,6 +117,7 @@ rich==15.0.0
 rpds-py==2026.9.1
 scikit-learn==1.9.1
 scipy==1.18.1
+scipy-stubs==1.18.1.1
 seaborn==0.13.2
 Send2Trash==2.1.0
 setuptools==84.2.1
@@ -119,6 +125,7 @@ six==1.17.0
 soupsieve==4.0
 stack-data==0.6.3
 statsmodels==0.15.0
+tabulate==0.10.0
 terminado==0.18.1
 threadpoolctl==3.7.0
 tinycss2==1.5.1
