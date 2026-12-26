@@ -32,7 +32,7 @@ Statistical reasoning and inference for AI, applied to UCI datasets.
 | 05 | Linear regression and least squares for home prices (Taipei real estate data) |
 | 06 | Generalized linear models: logistic regression for telecom churn and Poisson / negative binomial regression for bike demand |
 | 07 | Experimental design and ANOVA: repeated-measures ANOVA, Tukey HSD, and Bonferroni tests comparing AI models on NCAA football spending |
-| 08 | In progress |
+| 08 | Nonparametric statistics: Wilcoxon, Mann-Whitney, Kolmogorov-Smirnov, Kruskal-Wallis, and bootstrap confidence intervals on college football and basketball spending |
 
 Python dependencies are listed in [`Statistics-Data-Analysis-AI-Course/requirements.txt`](./Statistics-Data-Analysis-AI-Course/requirements.txt).
 
